@@ -97,6 +97,7 @@
 - **[Codex CLI](https://learn.chatgpt.com/docs/codex/cli)** — وكيل الطرفية من OpenAI، يعمل محليًا مقابل مستودعك بوضع تنفيذ معزول. `Open Source` `CLI`
 - **[Jules](https://jules.google/)** — وكيل غير متزامن من Google، يستنسخ مستودعًا في آلة سحابية ويعيد فرقًا. `Freemium` `Web`
 - **[OpenHands](https://www.openhands.dev/)** — وكيل مفتوح المصدر يفتح الملفات ويشغّل الاختبارات ويكرر داخل بيئة معزولة تتحكم فيها. `Open Source` `Web` `CLI`
+- **[ProPR](https://propr.dev/)** — يشغّل وكلاء البرمجة داخل حاويات Docker وأشجار عمل Git لمعالجة مشكلات GitHub بالتوازي وإرسال طلبات دمج للمراجعة. `Open Source`
 - **[Roo Code](https://github.com/RooCodeInc/Roo-Code)** — وكيل لـVS Code بأوضاع متمايزة للمعمارية والتنفيذ والتنقيح. `Open Source` `VS Code`
 - **[SWE-agent](https://swe-agent.com/)** — وكيل بحثي لإصلاح مشكلات GitHub، والتنفيذ الذي تُقاس عليه أكثر القياسات. `Open Source` `CLI`
 

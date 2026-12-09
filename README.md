@@ -87,6 +87,7 @@ Given a task and a repository, these work through it and come back with a diff.
 - **[Codex CLI](https://learn.chatgpt.com/docs/codex/cli)** — OpenAI's terminal agent, running locally against your repository with a sandboxed execution mode. `Open Source` `CLI`
 - **[Jules](https://jules.google/)** — Google's asynchronous agent, which clones a repository into a cloud VM and returns a diff. `Freemium` `Web`
 - **[OpenHands](https://www.openhands.dev/)** — Open-source agent that opens files, runs tests, and iterates inside a sandbox you control. `Open Source` `Web` `CLI`
+- **[ProPR](https://propr.dev/)** — Runs coding agents in Docker containers and Git worktrees to turn GitHub issues into pull requests in parallel. `Open Source`
 - **[Roo Code](https://github.com/RooCodeInc/Roo-Code)** — VS Code agent with distinct modes for architecture, implementation, and debugging. `Open Source` `VS Code`
 - **[SWE-agent](https://swe-agent.com/)** — Research agent for fixing GitHub issues, and the implementation most benchmarks are measured against. `Open Source` `CLI`
 
